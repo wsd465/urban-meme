@@ -1,0 +1,14 @@
+{
+  "version": "4.5.3 LTS",
+  "baked": true,
+  "frames": 240,
+  "blocks": 12,
+  "return_error": 0.0,
+  "moved_error": 0.0,
+  "gaps": [
+    0.6500000953674316,
+    0.6500000953674316,
+    0.6499996185302734
+  ],
+  "missing": []
+}
