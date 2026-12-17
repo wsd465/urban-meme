@@ -1,0 +1,76 @@
+{
+  "master": {
+    "file": "Twelve_60s.mp4",
+    "frames": 1440,
+    "fps": 24,
+    "seconds": 60.0,
+    "dimensions": "1920x1080",
+    "audio": "AAC 48 kHz stereo",
+    "decoded": true
+  },
+  "previews": [
+    {
+      "file": "SH010.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "SH020.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "SH030.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "SH040.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "SH050.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "SH060.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    },
+    {
+      "file": "Twelve_10s_Pilot.mp4",
+      "frames": 240,
+      "fps": 24,
+      "seconds": 10.0,
+      "dimensions": "960x540",
+      "audio": "AAC 48 kHz stereo",
+      "decoded": true
+    }
+  ]
+}

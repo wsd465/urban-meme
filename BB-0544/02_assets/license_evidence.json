@@ -1,0 +1,14 @@
+{
+  "order": 5698,
+  "external_media": [],
+  "modeling": "Blender primitives, modifiers, local shader nodes and pose animation",
+  "audio": "Locally synthesized tones and noise, no sample library",
+  "preview": "System glyphs rasterized into Contact.jpg only. No font files distributed.",
+  "tools": [
+    "https://www.blender.org/about/license/",
+    "https://ffmpeg.org/legal.html",
+    "https://numpy.org/doc/stable/license.html",
+    "https://www.python.org/psf/license/"
+  ],
+  "tools_redistributed": false
+}

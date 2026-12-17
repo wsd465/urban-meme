@@ -1,0 +1,66 @@
+{
+  "SH010": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": -0.0,
+    "records": 2880,
+    "camera_stations": 240
+  },
+  "SH020": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": -0.0,
+    "records": 2880,
+    "camera_stations": 240
+  },
+  "SH030": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": -0.0,
+    "records": 2880,
+    "camera_stations": 240
+  },
+  "SH040": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": 0.655,
+    "records": 2880,
+    "camera_stations": 198
+  },
+  "SH050": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": -0.0,
+    "records": 2880,
+    "camera_stations": 240
+  },
+  "SH060": {
+    "frames": 240,
+    "blocks": 12,
+    "camera_keys": 240,
+    "baked": true,
+    "min_vertical_clearance": -0.0,
+    "records": 2880,
+    "camera_stations": 223
+  },
+  "cuts": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sh010_return": 0.0,
+  "relocation_max_error": 0.0
+}
