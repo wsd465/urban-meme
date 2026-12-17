@@ -1,0 +1,9 @@
+SHA-256 OK 1499
+SH010 240 frames, moving camera, baked, 2880 transforms OK
+SH020 240 frames, moving camera, baked, 2880 transforms OK
+SH030 240 frames, moving camera, baked, 2880 transforms OK
+SH040 240 frames, moving camera, baked, 2880 transforms OK
+SH050 240 frames, moving camera, baked, 2880 transforms OK
+SH060 240 frames, moving camera, baked, 2880 transforms OK
+BB-0544 OK | 1440 RGB16 frames | 2 audio tracks | max transform error 0.0
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
